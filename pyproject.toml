@@ -1,0 +1,15 @@
+[project]
+name = "react-lab"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=1.6.0",
+    "typer>=0.12.0",
+    "rich>=13.0.0",
+    "dotenv>=0.9.9",
+]
+
+[project.scripts]
+react-lab = "react_lab.cli:app"
